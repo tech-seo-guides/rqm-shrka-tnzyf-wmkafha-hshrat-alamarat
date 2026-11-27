@@ -1,0 +1,27 @@
+{
+  "topic": "رقم شركة تنظيف ومكافحة حشرات الإمارات",
+  "slug": "rqm-shrka-tnzyf-wmkafha-hshrat-alamarat",
+  "topics": [
+    "content-strategy",
+    "uae",
+    "dubai",
+    "pest-control",
+    "cleaning-services",
+    "documentation"
+  ],
+  "sections": [
+    "دليل اختيار أفضل شركة تنظيف ومكافحة حشرات الإمارات",
+    "لماذا تحتاج إلى خدمات احترافية في الإمارات؟",
+    "خدماتنا المتكاملة تشمل:",
+    "كيفية اختيار الشركة المناسبة",
+    "مقارنة بين الخدمات اليدوية والخدمات الاحترافية",
+    "خطوات طلب الخدمة",
+    "أسئلة شائعة (FAQ)"
+  ],
+  "referenceUrl": "https://alyosr.ae/contact-us/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
